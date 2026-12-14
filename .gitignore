@@ -118,3 +118,4 @@ ios.ad*.json
 doc/intermediate
 
 .DS_Store
+KitChatDemo.xcodeproj/xcuserdata
